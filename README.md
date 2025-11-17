@@ -29,13 +29,4 @@ http://yessica-portfolio-s3.s3-website-us-east-1.amazonaws.com
 
 ---
 
-## 📸 Capturas del proceso
-
-A continuación se muestran algunas evidencias del despliegue en AWS:
-
-*(Las imágenes están dentro del repositorio en la carpeta `capturas/` o en el root, según cómo las hayas subido.)*
-
----
-
-## 📂 Estructura del repositorio
 
